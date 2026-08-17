@@ -33,6 +33,11 @@
     "deepseek-ai",
     "cordis",
     "plugin",
+    "agent",
+    "ai",
+    "web-ui",
+    "ui-plugin",
+    "sidebar",
     "vision",
     "image",
     "multimodal",
@@ -40,9 +45,6 @@
     "openai-compatible",
     "chat",
     "attachment",
-    "web-ui",
-    "sidebar",
-    "open-source",
     "javascript"
   ],
   "repository": {
