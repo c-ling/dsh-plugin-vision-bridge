@@ -42,20 +42,20 @@ Install into the web profile from GitHub (requires `pnpm` on `PATH`; otherwise u
 corepack fallback below):
 
 ```sh
-npx @deepseek-ai/dsh plugin --profile web add "github:c-ling/dsh-plugin-vision-bridge#v1.0.0"
+npx @deepseek-ai/dsh plugin --profile web add "github:c-ling/dsh-plugin-vision-bridge#v1.0.1"
 ```
 
 Or with an existing `dsh` binary:
 
 ```sh
-dsh plugin --profile web add "github:c-ling/dsh-plugin-vision-bridge#v1.0.0"
+dsh plugin --profile web add "github:c-ling/dsh-plugin-vision-bridge#v1.0.1"
 ```
 
 When `pnpm` is not on `PATH`:
 
 ```sh
 cd ~/.dsh/profiles/web
-corepack pnpm add "github:c-ling/dsh-plugin-vision-bridge#v1.0.0"
+corepack pnpm add "github:c-ling/dsh-plugin-vision-bridge#v1.0.1"
 ```
 
 > `dsh plugin` forwards its arguments to pnpm and fetches the package from this repo
@@ -96,9 +96,9 @@ plain-text user message, in that order.
 ## Update
 
 ```sh
-dsh plugin --profile web add "github:c-ling/dsh-plugin-vision-bridge#v1.0.0"
-# or: npx @deepseek-ai/dsh plugin --profile web add "github:c-ling/dsh-plugin-vision-bridge#v1.0.0"
-# or: cd ~/.dsh/profiles/web && corepack pnpm add "github:c-ling/dsh-plugin-vision-bridge#v1.0.0"
+dsh plugin --profile web add "github:c-ling/dsh-plugin-vision-bridge#v1.0.1"
+# or: npx @deepseek-ai/dsh plugin --profile web add "github:c-ling/dsh-plugin-vision-bridge#v1.0.1"
+# or: cd ~/.dsh/profiles/web && corepack pnpm add "github:c-ling/dsh-plugin-vision-bridge#v1.0.1"
 ```
 
 Re-running the install command with the new version pin upgrades the dependency;

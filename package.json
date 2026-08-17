@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-vision-bridge",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Vision bridge for the DeepSeek Harness web GUI: upload/paste images into a chat, describe them through an OpenAI-compatible vision API, and feed English text descriptions to text-only models.",
   "type": "module",
   "main": "lib/index.js",
