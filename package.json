@@ -1,0 +1,59 @@
+{
+  "name": "dsh-plugin-vision-bridge",
+  "version": "1.0.0",
+  "description": "Vision bridge for the DeepSeek Harness web GUI: upload/paste images into a chat, describe them through an OpenAI-compatible vision API, and feed English text descriptions to text-only models.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js"
+  ],
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": [],
+      "immediately": true
+    }
+  },
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "deepseek",
+    "deepseek-ai",
+    "cordis",
+    "plugin",
+    "vision",
+    "image",
+    "multimodal",
+    "vision-api",
+    "openai-compatible",
+    "chat",
+    "attachment",
+    "web-ui",
+    "sidebar",
+    "open-source",
+    "javascript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/c-ling/dsh-plugin-vision-bridge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/c-ling/dsh-plugin-vision-bridge/issues"
+  },
+  "homepage": "https://github.com/c-ling/dsh-plugin-vision-bridge#readme",
+  "scripts": {
+    "test": "node --test"
+  }
+}
