@@ -111,11 +111,12 @@ test("client factory loads, applies, and registers all three UI contributions", 
   assert.equal(client.loadCalls[0].id, "dsh-plugin-vision-bridge");
 
   const face = client.loadCalls[0].factory(function requireModule(name) {
-    assert.equal(name, "react");
-    return client.sandbox.React;
+    if (name === "react") return client.sandbox.React;
+    if (name === "@deepseek-ai/dsh-client-ui-attachment") return null;
+    throw new Error("unknown module " + name);
   });
   assert.equal(face.name, "dsh-plugin-vision-bridge");
-  assert.equal(JSON.stringify(face.inject), JSON.stringify(["slots", "locale", "sessions", "conversation", "conversationEvents"]));
+  assert.equal(JSON.stringify(face.inject), JSON.stringify(["slots", "locale", "sessions", "conversation", "conversationEvents", "connection", "remote", "settingsScope"]));
 
   const target = makeApplyTarget();
   face.apply(target.ctx);

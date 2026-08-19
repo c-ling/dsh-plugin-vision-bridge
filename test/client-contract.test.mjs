@@ -26,7 +26,7 @@ test("client bundle identity matches package name and export face", () => {
   assert.match(source, /exports\.apply = apply;/);
   assert.match(source, /exports\.name = pluginName;/);
   assert.equal(packageJson.name, "dsh-plugin-vision-bridge");
-  assert.match(source, /var inject = \["slots", "locale", "sessions", "conversation", "conversationEvents"\];/);
+  assert.match(source, /var inject = \["slots", "locale", "sessions", "conversation", "conversationEvents", "connection", "remote", "settingsScope"\];/);
 });
 
 test("package manifest is a dual-face web client plugin", () => {
