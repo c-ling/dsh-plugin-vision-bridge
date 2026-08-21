@@ -1,5 +1,11 @@
 # dsh-plugin-vision-bridge
 
+> **⚠️ This plugin is no longer maintained (deprecated)**
+> Recent DeepSeek Harness releases support image recognition natively (paste/upload
+> images directly to multimodal models), so this vision bridge is no longer needed.
+> There will be no further updates or feature requests. Please use the native harness
+> capability; this repository and its docs are kept for reference only.
+
 A DeepSeek Harness vision bridge: keeps the native paste/drop image experience,
 describes each image through an OpenAI-compatible vision API in English, and
 feeds DeepSeek a text-only transcript.
@@ -42,20 +48,20 @@ Install into the web profile from GitHub (requires `pnpm` on `PATH`; otherwise u
 corepack fallback below):
 
 ```sh
-npx @deepseek-ai/dsh plugin --profile web add "github:c-ling/dsh-plugin-vision-bridge#v1.1.1"
+npx @deepseek-ai/dsh plugin --profile web add "github:c-ling/dsh-plugin-vision-bridge#v1.1.2"
 ```
 
 Or with an existing `dsh` binary:
 
 ```sh
-dsh plugin --profile web add "github:c-ling/dsh-plugin-vision-bridge#v1.1.1"
+dsh plugin --profile web add "github:c-ling/dsh-plugin-vision-bridge#v1.1.2"
 ```
 
 When `pnpm` is not on `PATH`:
 
 ```sh
 cd ~/.dsh/profiles/web
-corepack pnpm add "github:c-ling/dsh-plugin-vision-bridge#v1.1.1"
+corepack pnpm add "github:c-ling/dsh-plugin-vision-bridge#v1.1.2"
 ```
 
 > `dsh plugin` forwards its arguments to pnpm and fetches the package from this repo
@@ -96,9 +102,9 @@ plain-text user message, in that order.
 ## Update
 
 ```sh
-dsh plugin --profile web add "github:c-ling/dsh-plugin-vision-bridge#v1.1.1"
-# or: npx @deepseek-ai/dsh plugin --profile web add "github:c-ling/dsh-plugin-vision-bridge#v1.1.1"
-# or: cd ~/.dsh/profiles/web && corepack pnpm add "github:c-ling/dsh-plugin-vision-bridge#v1.1.1"
+dsh plugin --profile web add "github:c-ling/dsh-plugin-vision-bridge#v1.1.2"
+# or: npx @deepseek-ai/dsh plugin --profile web add "github:c-ling/dsh-plugin-vision-bridge#v1.1.2"
+# or: cd ~/.dsh/profiles/web && corepack pnpm add "github:c-ling/dsh-plugin-vision-bridge#v1.1.2"
 ```
 
 Re-running the install command with the new version pin upgrades the dependency;

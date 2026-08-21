@@ -1,5 +1,10 @@
 # dsh-plugin-vision-bridge
 
+> **⚠️ 本插件已停止维护（Deprecated）**
+> 新版本的 DeepSeek Harness 已原生支持图片识别能力（可直接粘贴 / 上传图片给多模态模型），
+> 本插件的视觉桥接方案不再需要，后续不再更新、不再接受功能请求。
+> 请直接使用 Harness 原生图片识别；本仓库与文档仅作历史参考保留。
+
 DeepSeek Harness 视觉识别插件：保留原生粘贴 / 拖拽图片体验，发送时先由
 OpenAI 兼容视觉 API 生成英文描述，再把纯文本交给 DeepSeek。
 
@@ -33,20 +38,20 @@ OpenAI 兼容视觉 API 生成英文描述，再把纯文本交给 DeepSeek。
 从 GitHub 安装到 web profile（需要 `pnpm` 在 `PATH` 上；没有则用下面的 corepack 方式）：
 
 ```sh
-npx @deepseek-ai/dsh plugin --profile web add "github:c-ling/dsh-plugin-vision-bridge#v1.1.1"
+npx @deepseek-ai/dsh plugin --profile web add "github:c-ling/dsh-plugin-vision-bridge#v1.1.2"
 ```
 
 或使用已有的 `dsh` 命令：
 
 ```sh
-dsh plugin --profile web add "github:c-ling/dsh-plugin-vision-bridge#v1.1.1"
+dsh plugin --profile web add "github:c-ling/dsh-plugin-vision-bridge#v1.1.2"
 ```
 
 pnpm 不在 `PATH` 上时：
 
 ```sh
 cd ~/.dsh/profiles/web
-corepack pnpm add "github:c-ling/dsh-plugin-vision-bridge#v1.1.1"
+corepack pnpm add "github:c-ling/dsh-plugin-vision-bridge#v1.1.2"
 ```
 
 > `dsh plugin` 把参数原样转发给 pnpm，直接从本仓库拉取包（pnpm 9+，本机需装有 `git`）。
@@ -84,9 +89,9 @@ curl -s http://127.0.0.1:3080/plugins/dsh-plugin-vision-bridge/client.js | head 
 ## 更新
 
 ```sh
-dsh plugin --profile web add "github:c-ling/dsh-plugin-vision-bridge#v1.1.1"
-# 或：npx @deepseek-ai/dsh plugin --profile web add "github:c-ling/dsh-plugin-vision-bridge#v1.1.1"
-# 或：cd ~/.dsh/profiles/web && corepack pnpm add "github:c-ling/dsh-plugin-vision-bridge#v1.1.1"
+dsh plugin --profile web add "github:c-ling/dsh-plugin-vision-bridge#v1.1.2"
+# 或：npx @deepseek-ai/dsh plugin --profile web add "github:c-ling/dsh-plugin-vision-bridge#v1.1.2"
+# 或：cd ~/.dsh/profiles/web && corepack pnpm add "github:c-ling/dsh-plugin-vision-bridge#v1.1.2"
 ```
 
 用新的版本号重新执行安装命令即可升级依赖；`cordis.patch.yml` 中的 loader 行保持不变。
